@@ -1,0 +1,631 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manasi Chipra — Vasai Makeup Masterclass</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c77eae45d64b2551===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F6005E',
+        'on-primary': '#121212',
+        'primary-soft': '#FFE7E9',
+        'on-primary-soft': '#1B1314',
+        'secondary': '#C46300',
+        'on-secondary': '#141414',
+        'tertiary': '#008F8B',
+        'on-tertiary': '#171717',
+        'background': '#FBF7F7',
+        'on-background': '#1B1314',
+        'surface': '#FFFFFF',
+        'on-surface': '#1B1314',
+        'surface-2': '#F4EFEF',
+        'on-surface-2': '#1B1314',
+        'ink': '#1B1314',
+        'ink-2': '#605758',
+        'line': '#E3DADB',
+        'inverse': '#1B1314',
+        'on-inverse': '#FFFFFF',
+        'success': '#217B44',
+        'warning': '#A76900',
+        'danger': '#BE423F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'btn': '26px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'btn-x': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-btn': ['22px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-background text-ink font-body antialiased selection:bg-primary-soft selection:text-on-primary-soft">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-background/95 border-b border-line">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 bg-surface px-3 py-1 rounded-md border border-line focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBx0GifTTMso_T1oae2wZSXlhiNmYAQSSEpDF9KremV08umKNUMgVGCDCeMyOSHjBKkyRuTCiQ2vNyjchaeLI97hed8kDIzl6o51FdQgIyydcjQDG3URFVvEl8Hr7W6OcXOz66lTCcX_iPukF8K-ElxRj_Ulbbl_7Q2Cyf4kr1fZHJtuetxHrO0I0r7C0Tr1oD1TJeHzd7hsNHSmJ-_YzDsGYNacT0_jzX5i73YZGxqk-kczc1byk0j7l0n6_Q" alt="Manasi Chipra — Hair and Makeup Artist" class="h-10 w-auto object-contain" data-stitch-original-src="1b73955b05c0ded0===../../images/manasi_chipra_logo.png">
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-ink font-semibold border-b-2 border-primary pb-1 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#curriculum" class="font-label text-label-lg text-ink-2 hover:text-ink pb-1 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Curriculum</span>
+          </a>
+          <a href="#instructor" class="font-label text-label-lg text-ink-2 hover:text-ink pb-1 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Instructor</span>
+          </a>
+          <a href="#venue" class="font-label text-label-lg text-ink-2 hover:text-ink pb-1 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Venue</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-open-reserve type="button" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-headline text-label-btn px-btn-x py-2.5 rounded-btn transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink active:scale-[0.98]">
+            <span data-slot="label" data-design-text-token="label-btn">Reserve Seat</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-panel" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-btn bg-surface text-ink border border-line transition-colors duration-state-change ease-state-change hover:bg-surface-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Panel -->
+      <div id="mobile-nav-panel" hidden class="lg:hidden border-t border-line bg-surface px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-ink font-semibold border-l-2 border-primary pl-2 py-1">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#curriculum" class="font-label text-label-lg text-ink-2 hover:text-ink py-1">
+            <span data-design-text-token="label-lg">Curriculum</span>
+          </a>
+          <a href="#instructor" class="font-label text-label-lg text-ink-2 hover:text-ink py-1">
+            <span data-design-text-token="label-lg">Instructor</span>
+          </a>
+          <a href="#venue" class="font-label text-label-lg text-ink-2 hover:text-ink py-1">
+            <span data-design-text-token="label-lg">Venue</span>
+          </a>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-open-reserve type="button" class="sm:hidden w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-headline text-label-btn px-btn-x py-3 rounded-btn transition-opacity duration-state-change ease-state-change hover:opacity-90">
+            <span data-slot="label" data-design-text-token="label-btn">Reserve Seat</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-4 py-1.5 rounded-full bg-primary-soft text-on-primary-soft border border-line font-label text-label-md tabular-nums">
+              <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-md">Saturday, December 19, 2026 · 12 seats remaining</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-ink text-balance">Master Pro Artistry With Celebrity Makeup Artist Manasi Chipra</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink-2 max-w-prose text-pretty">Four-hour intensive makeup workshop covering basic application, signature soft glam, and pro tips at our Vasai, Mumbai studio. Trained by Daniel Bauer across editorial, fashion, films, and bridal.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" data-open-reserve type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-headline text-label-btn px-btn-x py-3.5 rounded-btn transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink active:scale-[0.98]">
+                <span data-slot="label" data-design-text-token="label-btn">Secure Your Seat</span>
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded-xl overflow-hidden border border-line bg-surface-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCahCMdT9cmdijtADZbZJ8LQOXKsp2GdLMJlv5clUQORWaSj8xeDQ79TrjP8EtG7IVSKVbOIA1AZCdGRHeVPzntcMIZyVtctMUJN4XxBZTAziNeghb5l-wYbhAHVenQ1m3GALKoAYTeQ4Snc7h6Kjz2N0Nk9AmEIKYdpPufOREPboymVBuhHv6eo4ECXMxENPIc6JZAgqzpleIanrpvaaJsxM1Y_x8-C9pRAbOXFsDzvzm1TGdkAGjj7526uQNR" alt="Luxury makeup artist Manasi Chipra demonstrating luminous soft glam inside the Vasai, Mumbai studio" class="w-full h-80 md:h-[460px] object-cover" data-stitch-original-src="d20848b735ff951e===../../images/hero_camille_studio.jpg">
+              <div class="bg-inverse text-on-inverse px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+                <div>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-primary-soft">Vasai, Mumbai Studio</p>
+                  <p data-design-text-token="title-md" class="font-body text-title-md text-on-inverse">4-Hour Studio Intensive</p>
+                </div>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-inverse tabular-nums">₹4,999</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Feature Highlights ("The Masterclass Experience") -->
+      <section id="curriculum" class="border-t border-line bg-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink text-balance">The Masterclass Experience</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-2 text-pretty">An extraordinary four-hour session in Vasai crafted for beauty enthusiasts seeking elite editorial and bridal techniques.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-background border border-line rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px] text-primary" aria-hidden="true">face_retouching_natural</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-ink">Basic Application</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Master skin prep, flawless foundation matching for Indian skin tones, and everyday dimensional contouring.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-background border border-line rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px] text-primary" aria-hidden="true">auto_awesome</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-ink">Signature Glam</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Learn Manasi’s signature soft glam, cut creases, seamless eyeshadow blending, and red-carpet highlighting.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-background border border-line rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-surface-2 text-ink flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px] text-secondary" aria-hidden="true">flare</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-ink">Pro Secrets</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Discover insider tricks from Miss Diva 2025, Dior, and film sets for humidity-proof longevity and flash photography.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-background border border-line rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-surface-2 text-ink flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px] text-tertiary" aria-hidden="true">card_giftcard</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-ink">Product Knowledge</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Explore luxury formulations and receive a take-home kit valued at over four thousand rupees.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Split Feature ("Curated Luxury") -->
+      <section id="instructor" class="border-t border-line bg-background py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1">
+              <div class="rounded-xl overflow-hidden border border-line bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmqZwNF1hJRu9Zi3q1BU_5FMiBsyiJ5R0Wanw3dLzXFOXdOhP0qbYwkrM0pUHzS1r3tx5yaHbrW5mRyJADDh22Fo1qs8J7Z4rQDbIXQUUASXTGZOWxrlXBmA3Mk3fmlsxlExUXS4NpusxYXqQVy8TRJlz6fZbcKzoP8HMRvDWnP48jtzFRYclrtHqqkXx_9dr0ZP_F-OgSKdMaZ2Yoq3UWPhuzO-55OvRA4drJsa6SejT0lhWAbyT6njlM15o" alt="Curated luxury take-home makeup kit with obsidian and gold serums, eyeshadow palette, pro brushes, and champagne" class="w-full h-80 md:h-[440px] object-cover" data-stitch-original-src="676df5cf2e1e4505===../../images/curated_luxury_kit.jpg">
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col items-start gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-sm">
+                  <span class="w-2 h-2 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-ink">Curated Luxury</span>
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink text-balance">Indulge in an Unforgettable Beauty Masterclass</h2>
+              </div>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-2 max-w-prose text-pretty">
+                Immerse yourself in a sophisticated Vasai studio environment designed for intimate, hands-on learning. Trained by Daniel Bauer across editorial, fashion, films, and bridal, Manasi brings her signature Beauty After Hours energy with refreshments and bespoke complexion coaching.
+              </p>
+
+              <ul class="flex flex-col gap-gutter-md w-full">
+                <li class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-success shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Group sizes strictly capped at twelve seats</span>
+                </li>
+                <li class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-success shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Personalized guidance from Manasi Chipra</span>
+                </li>
+                <li class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-success shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Luxury take-home product kit included</span>
+                </li>
+              </ul>
+
+              <div class="pt-gutter-xs">
+                <!-- COMPONENT: button-secondary -->
+                <button id="open-schedule-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-surface text-ink border border-line font-headline text-label-btn px-btn-x py-3.5 rounded-btn transition-colors duration-state-change ease-state-change hover:bg-surface-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink active:scale-[0.98]">
+                  <span data-slot="label" data-design-text-token="label-btn">View Workshop Schedule</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Testimonials ("Praise From Past Attendees") -->
+      <section class="border-t border-line bg-surface-2 py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink text-balance">Praise From Past Attendees</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Testimonial 1 -->
+            <article data-component-id="card-testimonial" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-line rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink text-pretty">
+                “Manasi&#39;s signature soft glam techniques completely transformed how I do my makeup. The Vasai studio vibe and Beauty After Hours energy made it feel like an editorial shoot.”
+              </p>
+              <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_kS0iiteLefSVWZaI2E8d3wyiZ_U6PxtBy3jh_Cqyh8MSYL7hbN2xZkApK3rCJRHJTsP9AMR7mJRf5TzR6HENP5DdYlu5nvErZeI3qpcBq2PIWyJL4Gpg4I9VveeTsBnmXP-9qcFcMjXi1Uq1bkGPqL5tFfGpH0gz9xYXVdxLec8Zjp-To8RiVm6Rs2Qsf6Yljb2GcWYYnBtokkZAUu0adASfj1WcBSp78J9oClkCzP95bOC6sE3lxsg" alt="Aanya Deshmukh" class="w-12 h-12 rounded-full object-cover border border-line shrink-0" data-stitch-original-src="9848e625db513231===../../images/avatar_victoria.jpg">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Aanya Deshmukh</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-ink-2">Bridal Client, Mumbai</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article data-component-id="card-testimonial" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-line rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink text-pretty">
+                “The product knowledge alone was worth triple the masterclass investment. Getting one-on-one tips from an artist trained by Daniel Bauer is an experience every beauty lover deserves.”
+              </p>
+              <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAikEH94YBDxR6KmQOcXJAG6Dw59JXU4qqemoR6o_ZcfEZjOkwOlvyc1G2VK6b_8QExerZAcpMaqXBxKnYm883nBk4bYedWMzDAScEbb9FjR1xz8AQKBm6FrjFbCDbeyemFcSOkXv_s19DjbdA17OpvWJVC7Ee8wWx6X-dggxLFBC1JG0VFAS9DdutmGdieBJEUzM4Siag1x_6DZo9yJdVaQhoPIBGrWfO-F1sJxbl3rkhZz41LoQ" alt="Rhea Kulkarni" class="w-12 h-12 rounded-full object-cover border border-line shrink-0" data-stitch-original-src="db29ab8eb64763f8===../../images/avatar_elena.jpg">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Rhea Kulkarni</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-ink-2">Fashion Stylist, Bandra</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article data-component-id="card-testimonial" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-line rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink text-pretty">
+                “Taking the four-hour workshop in Vasai was the best beauty investment I have ever made. The take-home kit is filled with luxury staples.”
+              </p>
+              <footer class="flex items-center gap-gutter-md pt-gutter-sm border-t border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALqiVjhsV-PxABlwKml7R-qvoRSudII222-OcPnAnzYibTDc5WQBaciR16keIGVIpCkAYpuq5rNmjlk_evrOEHWxxcFFhoBlIqPsoX7Oc_9x8k6x7wK8s0di_tsLqdQJewtiMt95xVAmTnpCx5teW4kAlWdoFsjRc_xAeIDdqvrqYDEAfCZH-_SYH0rSgxEUIzXEMrXR1ArFbazEouYNtA9ZvPhdgmMbXdbnpyRq2uouw6gLqc" alt="Tanvi Mehta" class="w-12 h-12 rounded-full object-cover border border-line shrink-0" data-stitch-original-src="e759770d3102b95a===../../images/avatar_chloe.jpg">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Tanvi Mehta</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-ink-2">Content Creator, Thane</p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Accordion ("Masterclass Details") -->
+      <section id="venue" class="border-t border-line bg-background py-section">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink text-balance">Masterclass Details</h2>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+            <details open class="group bg-surface border border-line rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none select-none hover:bg-surface-2 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-ink text-balance">What is included in the masterclass investment?</span>
+                <span class="material-symbols-outlined text-[22px] text-ink-2 transition-transform duration-state-change ease-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-2 border-t border-line">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Your ₹4,999 enrollment covers four hours of live, hands-on instruction with Manasi Chipra, refreshments, personalized complexion matching, and a curated luxury take-home kit valued at over ₹4,000.</p>
+              </div>
+            </details>
+
+            <details class="group bg-surface border border-line rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none select-none hover:bg-surface-2 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-ink text-balance">Do I need to bring my own makeup kit?</span>
+                <span class="material-symbols-outlined text-[22px] text-ink-2 transition-transform duration-state-change ease-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-2 border-t border-line">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">No—every seat is outfitted with sanitized artisan brushes, studio lighting, skin prep, and full shade ranges. You are welcome to bring two or three everyday products if you would like Manasi to evaluate them.</p>
+              </div>
+            </details>
+
+            <details class="group bg-surface border border-line rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none select-none hover:bg-surface-2 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-ink text-balance">What is the cancellation and refund policy?</span>
+                <span class="material-symbols-outlined text-[22px] text-ink-2 transition-transform duration-state-change ease-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-2 border-t border-line">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Cancellations made at least 7 days before the workshop receive a full refund or priority transfer to an upcoming Vasai batch. Seats may also be transferred to another guest up to 48 hours prior.</p>
+              </div>
+            </details>
+
+            <details class="group bg-surface border border-line rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none select-none hover:bg-surface-2 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-ink text-balance">Where is the Vasai, Mumbai studio located?</span>
+                <span class="material-symbols-outlined text-[22px] text-ink-2 transition-transform duration-state-change ease-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-2 border-t border-line">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-2 text-pretty">Makeup by Manasi Chipra Studio is located in Vasai West, Mumbai (10 minutes from Vasai Road Station). Exact studio pin and arrival details are shared upon seat confirmation.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Closing Call to Action -->
+      <section class="border-t border-line bg-background pb-section pt-gutter-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-inverse text-on-inverse rounded-xl px-gutter-lg py-12 md:px-16 md:py-16 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-xl">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-inverse text-balance">Claim Your Seat with Manasi Chipra</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary-soft text-pretty">Masterclass investment priced at ₹4,999 per attendee in Vasai, Mumbai. Only 12 seats available.</p>
+            </div>
+
+            <div class="shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-open-reserve type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-headline text-label-btn px-btn-x py-3.5 rounded-btn transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-inverse active:scale-[0.98]">
+                <span data-slot="label" data-design-text-token="label-btn">Enroll Now</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="border-t border-line bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-line">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center self-start bg-background px-3 py-1 rounded-md border border-line">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBx0GifTTMso_T1oae2wZSXlhiNmYAQSSEpDF9KremV08umKNUMgVGCDCeMyOSHjBKkyRuTCiQ2vNyjchaeLI97hed8kDIzl6o51FdQgIyydcjQDG3URFVvEl8Hr7W6OcXOz66lTCcX_iPukF8K-ElxRj_Ulbbl_7Q2Cyf4kr1fZHJtuetxHrO0I0r7C0Tr1oD1TJeHzd7hsNHSmJ-_YzDsGYNacT0_jzX5i73YZGxqk-kczc1byk0j7l0n6_Q" alt="Manasi Chipra — Hair and Makeup Artist" class="h-10 w-auto object-contain" data-stitch-original-src="1b73955b05c0ded0===../../images/manasi_chipra_logo.png">
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-ink-2 max-w-xs">Four-hour luxury makeup artistry workshops in Vasai, Mumbai. Editorial, Fashion, Films &amp; Bridal.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Studio</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#venue" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Vasai, Mumbai</a></li>
+              <li><a href="#instructor" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Bridal &amp; Editorial</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Self-Grooming</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Masterclass</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#curriculum" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Curriculum</a></li>
+              <li><a href="#curriculum" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Product Kit</a></li>
+              <li><a href="#venue" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">FAQs</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-ink">Connect</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#instructor" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">@makeupbymanasichipra</a></li>
+              <li><a href="#instructor" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">@brides_by_manasichipra</a></li>
+              <li><a href="#venue" class="font-body text-body-sm text-ink-2 hover:text-ink transition-colors">Cancellation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-ink-2">© 2026 Makeup by Manasi Chipra. All rights reserved.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-ink-2 tabular-nums">Saturday, December 19, 2026 · 12 seats remaining</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Schedule Modal -->
+  <div id="schedule-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-inverse/60 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="schedule-modal-title">
+    <div class="bg-surface border border-line rounded-xl max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Saturday, December 19, 2026 · Vasai</span>
+          <h3 id="schedule-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">4-Hour Workshop Schedule</h3>
+        </div>
+        <button id="close-schedule-btn" type="button" aria-label="Close schedule" class="w-10 h-10 rounded-full bg-surface-2 text-ink flex items-center justify-center hover:bg-line transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <ol class="flex flex-col gap-gutter-md border-t border-line pt-gutter-md">
+        <li class="flex justify-between gap-gutter-md">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Welcome Refreshments &amp; Skin Prep</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ink-2 tabular-nums shrink-0">1:00 PM</span>
+        </li>
+        <li class="flex justify-between gap-gutter-md">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Basic Application &amp; Complexion</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ink-2 tabular-nums shrink-0">1:30 PM</span>
+        </li>
+        <li class="flex justify-between gap-gutter-md">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Signature Soft Glam &amp; Cut Crease</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ink-2 tabular-nums shrink-0">2:45 PM</span>
+        </li>
+        <li class="flex justify-between gap-gutter-md">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-ink">Pro Secrets, Product Kit &amp; Q&amp;A</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ink-2 tabular-nums shrink-0">4:00 PM – 5:00 PM</span>
+        </li>
+      </ol>
+      <button data-open-reserve type="button" class="w-full inline-flex items-center justify-center bg-primary text-on-primary font-headline text-label-btn px-btn-x py-3 rounded-btn hover:opacity-90">
+        <span data-slot="label" data-design-text-token="label-btn">Secure Your Seat</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Seat Reservation Modal -->
+  <div id="reserve-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-inverse/60 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+    <div class="bg-surface border border-line rounded-xl max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">12 seats remaining · ₹4,999</span>
+          <h3 id="reserve-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Reserve Your Seat</h3>
+        </div>
+        <button id="close-reserve-btn" type="button" aria-label="Close reservation dialog" class="w-10 h-10 rounded-full bg-surface-2 text-ink flex items-center justify-center hover:bg-line transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="reserve-form" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="attendee-name" data-design-text-token="label-md" class="font-label text-label-md text-ink">Full Name</label>
+          <input id="attendee-name" type="text" required placeholder="Aanya Deshmukh" class="w-full rounded-DEFAULT border border-line bg-surface-2 px-gutter-md py-3 font-body text-body-md text-ink focus:border-primary focus:ring-0">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="attendee-email" data-design-text-token="label-md" class="font-label text-label-md text-ink">Email Address</label>
+          <input id="attendee-email" type="email" required placeholder="aanya@example.com" class="w-full rounded-DEFAULT border border-line bg-surface-2 px-gutter-md py-3 font-body text-body-md text-ink focus:border-primary focus:ring-0">
+        </div>
+        <button type="submit" class="w-full inline-flex items-center justify-center bg-primary text-on-primary font-headline text-label-btn px-btn-x py-3.5 rounded-btn hover:opacity-90">
+          <span data-slot="label" data-design-text-token="label-btn">Enroll Now</span>
+        </button>
+      </form>
+
+      <div id="reserve-confirmation" hidden class="bg-primary-soft text-on-primary-soft rounded-md p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[22px] text-success shrink-0" aria-hidden="true">check_circle</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-ink">Your seat request for December 19, 2026 in Vasai is confirmed. Check your inbox for studio check-in details.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobilePanel = document.getElementById('mobile-nav-panel');
+      if (menuToggle && mobilePanel) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobilePanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobilePanel.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobilePanel.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var scheduleModal = document.getElementById('schedule-modal');
+      var openScheduleBtn = document.getElementById('open-schedule-btn');
+      var closeScheduleBtn = document.getElementById('close-schedule-btn');
+      if (openScheduleBtn && scheduleModal) {
+        openScheduleBtn.addEventListener('click', function () {
+          scheduleModal.removeAttribute('hidden');
+        });
+      }
+      if (closeScheduleBtn && scheduleModal) {
+        closeScheduleBtn.addEventListener('click', function () {
+          scheduleModal.setAttribute('hidden', '');
+        });
+      }
+
+      var reserveModal = document.getElementById('reserve-modal');
+      var closeReserveBtn = document.getElementById('close-reserve-btn');
+      var reserveForm = document.getElementById('reserve-form');
+      var reserveConfirmation = document.getElementById('reserve-confirmation');
+      var reserveTriggers = document.querySelectorAll('[data-open-reserve]');
+      reserveTriggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (scheduleModal) scheduleModal.setAttribute('hidden', '');
+          if (reserveModal) reserveModal.removeAttribute('hidden');
+        });
+      });
+      if (closeReserveBtn && reserveModal) {
+        closeReserveBtn.addEventListener('click', function () {
+          reserveModal.setAttribute('hidden', '');
+        });
+      }
+      if (reserveForm && reserveConfirmation) {
+        reserveForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          reserveForm.setAttribute('hidden', '');
+          reserveConfirmation.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

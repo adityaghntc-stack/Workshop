@@ -1,0 +1,6 @@
+{
+  "name": "Manasi Chipra — Vasai Makeup Masterclass",
+  "description": "Four-hour luxury makeup artistry masterclass by celebrity makeup artist Manasi Chipra in Vasai, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
